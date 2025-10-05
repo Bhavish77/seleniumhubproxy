@@ -1,0 +1,23 @@
+{
+    "capabilities": [
+      {
+        "platformName": "Android",
+        "browserName": "Chrome",
+        "maxInstances": 1,
+        "automationName": "UiAutomator2",
+        "deviceName": "emulator-5554"
+      }
+    ],
+    "configuration": {
+      "cleanUpCycle": 2000,
+      "timeout": 30000,
+      "proxy": "org.openqa.grid.selenium.proxy.DefaultRemoteProxy",
+      "url": "http://127.0.0.1:4723/wd/hub",
+      "host": "127.0.0.1",
+      "port": 4723,
+      "hubHost": "127.0.0.1",
+      "hubPort": 4444,
+      "maxSession": 1
+    }
+  }
+  

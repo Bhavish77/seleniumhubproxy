@@ -1,0 +1,19 @@
+{
+  "name": "seleniumhub",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0",
+    "http-proxy-middleware": "^3.0.5",
+    "selenium-webdriver": "^4.35.0",
+    "webdriverio": "^9.20.0"
+  }
+}

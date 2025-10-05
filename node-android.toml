@@ -1,0 +1,12 @@
+[server]
+port = 5566
+
+[node]
+detect-drivers = false
+
+[relay]
+url = "http://localhost:4723"
+status-endpoint = "/status"
+configs = [
+    "1", "{\"platformName\": \"Android\", \"appium:automationName\": \"UiAutomator2\", \"appium:deviceName\": \"emulator-5554\"}"
+]
